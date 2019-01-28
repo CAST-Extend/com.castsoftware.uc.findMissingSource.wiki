@@ -29,12 +29,12 @@ This tool provides a list for all missing source file. It manages the following 
 Give the details list of all file names those are missing from delivered source code ans packaging failing due to that.
 
 In what situation should you use this tool?
-Pacakaging having warnings due to missing source code
+Packaging having warnings due to missing source code
 
 Use cases
 This tool provides the following support:
 
-Provide all file lists.
+Provide all file lists not present in source delivery folder.
 
 CAST AIP compatibility
 This extension is tested on 8.3.5
@@ -60,7 +60,8 @@ Source preparation and analysis configuration instructions FP supported license 
 
 
 Analysis processing
-The too will work at analysis completion.
+
+The tool will work at analysis completion level when log files generated.
 
 Checks to be performed upon analysis
 The output will be shown in "execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
