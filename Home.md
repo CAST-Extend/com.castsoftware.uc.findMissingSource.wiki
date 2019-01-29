@@ -1,5 +1,5 @@
-Welcome to the com.castsoftware.uc.findMissingSource wiki!
-Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
+Welcome to the FAEM: Identify missing code for java - wiki!
+Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Plea se consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
 
 # Table of content
 * Introduction
@@ -25,6 +25,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * Release Notes
 
 # Introduction
+Automation Tool for Finding Missing Source files from delivered source code(Java/J2EE Based Application).
 This tool provides a list for all missing source file. It manages the following aspects:
 Give the details list of all file names those are missing from delivered source code ans packaging failing due to that.
 
