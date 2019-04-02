@@ -48,7 +48,7 @@ CAST AIP release	CSS	Oracle	Microsoft
 All supported releases	Supported		
 
 # Configuration instructions
-1. Extension should be downloaded and installed as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP.
+1. Extension should be downloaded as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP.
 2. Need to complete analysis, and log file should get generated properly.
 3. Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
 4.  Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , inside extension as for example: C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
