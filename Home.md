@@ -27,7 +27,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 # Introduction
 Automation Tool for Finding Missing Source files from delivered source code(Java/J2EE Based Application).
 This tool provides a list for all missing source file. It manages the following aspects:
-Give the details list of all file names those are missing from delivered source code ans packaging failing due to that.
+Give the details list of all file names those are missing from delivered source code and packaging failing due to that.
 
 In what situation should you use this tool?
 Packaging having warnings due to missing source code
@@ -50,9 +50,13 @@ All supported releases	Supported
 # Configuration instructions
 1. Extension should be downloaded as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP.
 2. Need to complete analysis, and log file should get generated properly.
-3. Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
-4.  Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , inside extension as for example: C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
-5. xsl file should generated at the same path location, under Extension floder.
+3. The extension can execute in two ways:
+	a. This extension can be execute as part of standard Extension. In this case , apply the extension through managed server and run the analysis. the xsl file will generated after the analysis completed and will be stored under LISA Folder.
+	b. This extension can be execute through batch file. In this case, the following steps need tpo follow:
+		1b.Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
+		2b. Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , inside extension as for example: 
+			C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
+		3b. xsl file should generated will be stored under LISA Folder.
 
 # Operation instructions
 Source preparation and analysis configuration instructions FP supported license key to be used
@@ -69,7 +73,7 @@ The output will be shown in "execute" tab of CMS in "Reports and Logs" section w
 # What results can you expect?
 One file will be generated :
 
-xsl file having list of all missing file names.
+xsl file get generated which having list of all missing Java file names.
 
 
 Known issues
@@ -79,8 +83,12 @@ Limitations and potential enhancements
 add any if known enhancement
 
 # Versions
-Version 1.0.0 Release Notes
+Version 1.0.0 Release Notes - Initial Release
+Version 1.0.2 - Introduce Batch File
+Version 1.0.3 - Implementation of Logic to execute the extension through Standard Extension
 
 
 # Release Notes
-First public version
+First public version(1.0.0) - - Initial Release
+Version 1.0.2 - Introduce Batch File
+Version 1.0.3 - Implementation of Logic to execute the extension through Standard Extension
