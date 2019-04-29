@@ -47,16 +47,17 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 CAST AIP release	CSS	Oracle	Microsoft
 All supported releases	Supported		
 
-# Configuration instructions
-1. Extension should be downloaded as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP.
-2. Need to complete analysis, and log file should get generated properly.
-3. The extension can execute in two ways:
-	a. This extension can be execute as part of standard Extension. In this case , apply the extension through managed server and run the analysis. the xsl file will generated after the analysis completed and will be stored under LISA Folder.
-	b. This extension can be execute through batch file. In this case, the following steps need tpo follow:
-		1b.Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
-		2b. Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , inside extension as for example: 
-			C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
-		3b. xsl file should generated will be stored under LISA Folder.
+#  Configuration instructions
+1. 1. Extension should be downloaded as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP.
+1. 2. Need to complete analysis, and log file should get generated properly.
+1. 3. The extension can execute in two ways:
+1. 	a. This extension can be execute as part of standard Extension. In this case , apply the extension through managed server and run the analysis. the xsl file will generated after the analysis completed and will be stored under LISA Folder.
+1. 	b. This extension can be execute through batch file. In this case, the following steps need tpo follow:
+1. 		1b.Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
+1. 		2b. Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , inside 
+1.                     extension as for example: 
+1. 			C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
+1. 		3b. xsl file should generated and will be stored under LISA Folder.
 
 # Operation instructions
 Source preparation and analysis configuration instructions FP supported license key to be used
