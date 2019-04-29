@@ -47,17 +47,20 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 CAST AIP release	CSS	Oracle	Microsoft
 All supported releases	Supported		
 
-#  Configuration instructions
+# Configuration instructions
 1. Extension should be downloaded as per standard documentation mentioned here : https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP.
 2. Need to complete analysis, and log file should get generated properly.
 3. The extension can execute in two ways:
- 	a. This extension can be execute as part of standard Extension. In this case , apply the extension through managed server and run the analysis. the xsl file will generated after the analysis completed and will be stored under LISA Folder.
- 	b. This extension can be execute through batch file. In this case, the following steps need tpo follow:
- 		1b.Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
- 		2b. Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , inside 
-                     extension as for example: 
- 			C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
- 		3b. xsl file should generated and will be stored under LISA Folder.
+
+       ** a.** This extension can be execute as part of standard Extension. In this case , apply the extension through 
+               managed server and run the analysis. the xsl file will generated after the analysis completed and will be 
+               stored under LISA Folder.
+       ** b.** This extension can be execute through batch file. In this case, the following steps need tpo follow:
+            1b. Need to Pass the KB Name and App Name in the Batch file.(findmissingsource.bat)
+            2b. Run findmissingsource.bat from cmd prompt (location should be the same on Extension folder , 
+                inside extension as for example: C:\ProgramData\CAST\CAST\Extensions\com.custsoftware.findMissingSource)
+            3b. xsl file should generated will be stored under LISA Folder.
+		
 
 # Operation instructions
 Source preparation and analysis configuration instructions FP supported license key to be used
@@ -84,12 +87,10 @@ Limitations and potential enhancements
 add any if known enhancement
 
 # Versions
-# Version 1.0.0 Release Notes - Initial Release
-# Version 1.0.2 - Introduce Batch File
-# Version 1.0.3 - Implementation of Logic to execute the extension through Standard Extension
+1. Version 1.0.0 Release Notes - Initial Release
+1. Version 1.0.2 - Introduce Batch File
+1. Version 1.0.3 - Implementation of Logic to execute the extension through Standard Extension
 
 
 # Release Notes
-# First public version(1.0.0) - - Initial Release
-# Version 1.0.2 - Introduce Batch File
-# Version 1.0.3 - Implementation of Logic to execute the extension through Standard Extension
+First public version
